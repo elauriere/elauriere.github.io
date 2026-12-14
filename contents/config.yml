@@ -24,8 +24,8 @@ sections:
   - id: awards
     nav: PUBLICATIONS
     title: PUBLICATION
-    icon: bi-award-fill
+    icon: bi-journal-bookmark-fill
   - id: conferences
     nav: CONFERENCES
     title: CONFERENCES
-    icon: bi-file-text-fill
+    icon: bi-mic-fill
