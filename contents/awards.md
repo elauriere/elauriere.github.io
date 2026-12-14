@@ -1,12 +1,10 @@
 
-- Outstanding Graduate Award (CUMT), 2025.
+#### Submitted
 
-- National Scholarship for Graduate Students (Ministry of Education, China), 2024.
+- Chao, F., **Laurière, E.**, Zhao, W., Shi, Y., & Verhulst-Georgoulis, A. (2026). Reassessing the Measurement of Child Labor: Trends Across World Regions, 2000-2025 (arXiv:2612.01384). arXiv. https://doi.org/10.48550/arXiv.2612.01384
 
-- First-Prize Graduate Academic Scholarship (CUMT), 2023 & 2024.
+#### Published
 
-- Outstanding Undergraduate Thesis Award (Jiangsu, China), 2022.
+- Verhulst-Georgoulis, A., **Laurière, E.**, & Chao, F. (2026). Child labour affects 138 million children worldwide—And far more counting domestic work. Population & Societies, 641(2), 1–4. https://doi.org/10.3917/popsoc.641.0001
 
-- First-Prize Corporate Scholarship (CUMT), 2020.
 
-- First-Prize Undergraduate Academic Scholarship (CUMT), 2019.
