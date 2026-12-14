@@ -13,7 +13,7 @@ body {
 }
 
 .header {
-    border-bottom: solid 2px var(--bs-blue);
+    border-bottom: solid 2px #9674A3;
     z-index: 10000;
 }
 
