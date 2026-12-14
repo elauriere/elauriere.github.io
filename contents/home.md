@@ -7,6 +7,6 @@ My main research interests lie at the intersection of demography and economics, 
 #### Contact
 
 Email: estelle.lauriere@gmail.com
-Find me on [LinkedIn](www.linkedin.com/in/estelle-laurière-3088722b4) 
+Find me on [LinkedIn](https://www.linkedin.com/in/estelle-laurière-3088722b4) 
 
 
