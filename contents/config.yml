@@ -18,10 +18,14 @@ sections:
     title: Estelle Laurière
     href: '#page-top' # Default to '#<id>' if not specified
   - id: publications
-    nav: PUBLICATIONS
-    title: PUBLICATIONS
+    nav: CV
+    title: CV
     icon: bi-file-text-fill
   - id: awards
-    nav: AWARDS
-    title: AWARDS
+    nav: PUBLICATIONS
+    title: PUBLICATION
     icon: bi-award-fill
+  - id: conferences
+    nav: CONFERENCES
+    title: CONFERENCES
+    icon: bi-file-text-fill
