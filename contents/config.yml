@@ -23,7 +23,7 @@ sections:
     icon: bi-file-text-fill
   - id: publications
     nav: PUBLICATIONS
-    title: PUBLICATION
+    title: PUBLICATIONS
     icon: bi-journal-bookmark-fill
   - id: conferences
     nav: CONFERENCES
