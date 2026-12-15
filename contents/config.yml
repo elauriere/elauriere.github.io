@@ -17,11 +17,11 @@ sections:
     nav: HOME
     title: Estelle Laurière
     href: '#page-top' # Default to '#<id>' if not specified
-  - id: publications
+  - id: cv
     nav: CV
     title: CV
     icon: bi-file-text-fill
-  - id: awards
+  - id: publiations
     nav: PUBLICATIONS
     title: PUBLICATION
     icon: bi-journal-bookmark-fill
