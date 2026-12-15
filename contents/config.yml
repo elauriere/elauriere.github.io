@@ -21,7 +21,7 @@ sections:
     nav: CV
     title: CV
     icon: bi-file-text-fill
-  - id: publiations
+  - id: publications
     nav: PUBLICATIONS
     title: PUBLICATION
     icon: bi-journal-bookmark-fill
